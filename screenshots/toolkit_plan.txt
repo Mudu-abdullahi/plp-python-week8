@@ -1,0 +1,48 @@
+
+PLP PYTHON WEEK 8 - PERSONAL TOOLKIT PLAN
+
+1. TOOLS
+
+Tool 1: Simple Calculator
+Description: Performs addition, subtraction, multiplication and division on two numbers.
+Concepts: Functions, conditionals, input, float, f-strings.
+
+Tool 2: To-Do List
+Description: Allows users to add, view and remove tasks.
+Concepts: Lists, while loops, conditionals, f-strings.
+
+Tool 3: Even and Odd Checker
+Description: Checks whether a number is even or odd.
+Concepts: Conditionals, modulo operator, input, f-strings.
+
+Tool 4: Number Guessing Game
+Description: Allows the user to guess a secret number until they get it correct.
+Concepts: While loop, conditionals, integer conversion.
+
+2. EXACT MENU TEXT
+
+========================================
+       WELCOME TO MY PYTHON TOOLKIT
+========================================
+1. Simple Calculator
+2. To-Do List
+3. Even and Odd Checker
+4. Number Guessing Game
+5. Quit
+========================================
+
+Enter your choice (1-5):
+
+3. PROGRAM STRUCTURE
+
+- Display the welcome message.
+- Use a while loop to keep showing the menu.
+- Use if, elif and else to select tools.
+- Return to the menu after each tool.
+- Display an error message for invalid choices.
+- Exit when the user chooses option 5.
+
+4. EXPECTED RESULT
+
+A user-friendly Python toolkit with four working tools,
+clear messages, comments and proper input handling.
